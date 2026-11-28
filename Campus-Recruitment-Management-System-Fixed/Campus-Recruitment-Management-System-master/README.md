@@ -1,25 +1,17 @@
-# UNIVERSITY INSTITUTE OF ENGINEERING & TECHNOLOGY C.S.J.M.U. KANPUR
+# S R Institute Of Management And Technology
 
 # Computer Science Department
+# Raj Bharti
+# Ghanshyam Sharma
 
-## CSE-S301 (D.B.M.S.) PROJECT
 
 # CAMPUS RECRUITMENT MANAGEMENT SYSTEM
 
-##### SUBMITTED BY
-
-##### AKASH VERMA 
-
-##### CSJMA16001390 004 
-
-##### PREETI SAHANI
-
-##### CSJMA16001390 103
 
 ##### (B. TECH CSE 3rd YEAR 2K16)
 
 ##### - SUBMITTED TO-
-##### ER. DEEPAK KUMAR VERMA (CSE-S301 INSTRUCTOR)
+
 
 
 
